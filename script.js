@@ -13,6 +13,11 @@
     window.scrollTo(0, 0);
     setTimeout(() => { gate.hidden = true; }, 900);
     observeReveals();
+    setTimeout(() => {
+      const hint = document.getElementById("scroll-hint");
+      hint.hidden = false;
+      window.addEventListener("scroll", () => { hint.hidden = true; }, { once: true });
+    }, 2000);
   });
 
   // Background song: starts only when the invitation is opened, and the button toggles it
