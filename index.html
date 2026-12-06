@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="You are invited to the wedding of Barani and Kishor" />
+  <title>Barani weds Kishor | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=3" />
+<script type='text/javascript' src='https://api.netlify.com/8XSz7zU-I5KpzwBSbrgy6wnXWRnjaM_EuKduIhRn1ZSln8AOGq-I9-JvYd5SoJ6M4J5S2n4J7F3s1AnMZ-aNf3gJsl2U7tbBdOjPXAUP8hquNYHnNY2zUa6H8NpE-MBmAGvdvVD8bIXGXTAABQzxo7POIMQT7OrDb3-qkRPEgfA1x11cHBpronqN3ZgHfU_PKFXxdrY69CgwcbsI33eW_1jOZHIZRcSzgbXmbcrWJB-3qDkTZJgPmPYWmSmCzH5XcqMQNj2nHxtfVuA7Jf6J1qzg8pge0-LZQlLrPoGxVmku_86XGCk05drdOqC2h0lSTJ1ofhNqCeuY0uuor8JGdQ6bIP44NP9xRHU4vfHxOQuPTwJ8UjQ80Rv5BOkuO2nADy0BWgTzOTHI9DVDN2xbIcLuFT2I8HUBemHK1uVPBEAEl7Dh--qLR26-PKy3K-ziRrXxCHfhKgE6Z6wuL6QO8vqVjqtfovsYPM8hYvWXudpsB5K2BrnauV20IhsL1Tai1y5DnC91fymEvMhWZSM2'></script></head>
+<body>
+  <canvas id="snow" class="snow" aria-hidden="true"></canvas>
+
+  <!-- ============ COVER ============ -->
+  <div id="gate" class="gate">
+    <div class="gate-card">
+      <img class="cover-art" src="shiv-parvati-user.jpg" alt="Lord Shiva and Goddess Parvati" />
+      <p class="gate-eyebrow">Shubha Vivaham</p>
+      <h1 class="gate-names">Barani weds Kishor</h1>
+      <button id="open-btn" class="btn btn-maroon" type="button">Open the invitation</button>
+      <p class="tap-hint">Tap to open</p>
+    </div>
+  </div>
+
+  <!-- ============ INVITATION ============ -->
+  <main id="invite" class="invite" hidden>
+
+    <header class="hero reveal">
+      <p class="om">॥ ॐ उमामहेश्वराभ्यां नमः ॥</p>
+      <img class="hero-art" src="shiv-parvati-black.jpg" alt="Lord Shiva and Goddess Parvati" />
+    </header>
+
+    <section class="section reveal">
+      <p class="kicker">Join us as we celebrate the union of a lifetime</p>
+      <p class="small-text">With blessings from our elders and the divine</p>
+      <p class="intro">Together with our families, we joyfully invite you to be part of the beginning of our beautiful journey.</p>
+      <div class="couple">
+        <div>
+          <h3 class="couple-name">Barani</h3>
+          <p class="couple-role">Bride</p>
+        </div>
+        <span class="amp" aria-hidden="true">&amp;</span>
+        <div>
+          <h3 class="couple-name">Kishor</h3>
+          <p class="couple-role">Groom</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="quote">
+        <p>"Mangalyam tantunanena mama jeevana hetunaa<br />kanthe badhnami subhage tvam jeeva sharadam shatam."</p>
+        <span>With the sacred thread, I tie this knot. May you live a hundred autumns.</span>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <p class="kicker">A little surprise</p>
+      <h2 class="section-title">Save the date</h2>
+      <div class="std-card">
+        <div class="std-content">
+          <p class="std-day">Sunday</p>
+          <p class="std-num">11</p>
+          <p class="std-month">April · 2027</p>
+          <p class="std-time">10:30 am · Mumbai</p>
+        </div>
+        <canvas id="scratch" aria-label="Scratch to reveal the wedding date"></canvas>
+      </div>
+      <button id="reveal-btn" class="reveal-pill" type="button">Tap here to reveal instead</button>
+    </section>
+
+    <section class="section reveal">
+      <h2 class="section-title">Counting the days</h2>
+      <p class="section-sub">Until the big day</p>
+      <div class="countdown">
+        <div class="cd-box"><strong id="cd-days">--</strong><span>Days</span></div>
+        <div class="cd-box"><strong id="cd-hours">--</strong><span>Hours</span></div>
+        <div class="cd-box"><strong id="cd-mins">--</strong><span>Minutes</span></div>
+        <div class="cd-box"><strong id="cd-secs">--</strong><span>Seconds</span></div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <p class="kicker">Join us for</p>
+      <h2 class="section-title">The celebrations</h2>
+      <div class="events">
+        <article class="event-card" data-title="Nalangu" data-start="2027-04-10T18:00:00+05:30" data-end="2027-04-10T21:00:00+05:30" data-location="Bride's residence, Malad, Mumbai">
+          <h3 class="event-name">Nalangu</h3>
+          <p class="event-when">Saturday, 10 April 2027</p>
+          <p class="event-meta">6:00 pm</p>
+          <p class="event-place">Bride's residence</p>
+          <p class="event-meta">Malad, Mumbai</p>
+          <p class="event-dress">Dress: Shades of yellow</p>
+          <p class="event-desc">Haldi and a musical evening</p>
+          <div class="event-links">
+            <a class="event-directions" target="_blank" rel="noopener">Directions</a>
+            <a class="event-calendar" target="_blank" rel="noopener">Save date</a>
+          </div>
+        </article>
+        <article class="event-card" data-title="Muhurtham" data-start="2027-04-11T10:30:00+05:30" data-end="2027-04-11T12:30:00+05:30" data-location="Wedding venue, Mumbai">
+          <h3 class="event-name">Muhurtham</h3>
+          <p class="event-when">Sunday, 11 April 2027</p>
+          <p class="event-meta">10:30 am</p>
+          <p class="event-place">Wedding venue</p>
+          <p class="event-meta">Mumbai</p>
+          <p class="event-dress">Dress: Traditional</p>
+          <p class="event-desc">Traditional wedding ceremony followed by the feast (sadhya)</p>
+          <div class="event-links">
+            <a class="event-directions" target="_blank" rel="noopener">Directions</a>
+            <a class="event-calendar" target="_blank" rel="noopener">Save date</a>
+          </div>
+        </article>
+        <article class="event-card" data-title="Reception" data-start="2027-04-11T13:30:00+05:30" data-end="2027-04-11T16:30:00+05:30" data-location="Reception venue, Mumbai">
+          <h3 class="event-name">Reception</h3>
+          <p class="event-when">Sunday, 11 April 2027</p>
+          <p class="event-meta">7:00 pm</p>
+          <p class="event-place">Reception venue</p>
+          <p class="event-meta">Mumbai</p>
+          <p class="event-dress">Dress: Indo-western</p>
+          <p class="event-desc">Evening celebration with dinner and blessings</p>
+          <div class="event-links">
+            <a class="event-directions" target="_blank" rel="noopener">Directions</a>
+            <a class="event-calendar" target="_blank" rel="noopener">Save date</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <p class="kicker">Our moments</p>
+      <h2 class="section-title">Photo album</h2>
+      <div class="slider">
+        <div class="slider-track" id="slider-track">
+          <button class="slide" type="button" aria-label="Open photo 1 full screen">
+            <img src="photos/1.jpg" alt="Wedding photo 1" />
+          </button>
+          <button class="slide" type="button" aria-label="Open photo 2 full screen">
+            <img src="photos/2.jpg" alt="Wedding photo 2" />
+          </button>
+          <button class="slide" type="button" aria-label="Open photo 3 full screen">
+            <img src="photos/3.jpg" alt="Wedding photo 3" />
+          </button>
+          <button class="slide" type="button" aria-label="Open photo 4 full screen">
+            <img src="photos/4.jpg" alt="Wedding photo 4" />
+          </button>
+        </div>
+        <div class="slider-controls">
+          <button id="prev-slide" class="arrow" type="button" aria-label="Previous photo">&#8249;</button>
+          <div id="slider-dots" class="dots"></div>
+          <button id="next-slide" class="arrow" type="button" aria-label="Next photo">&#8250;</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section venue reveal">
+      <h2 class="section-title">Venue</h2>
+      <p class="venue-name">Wedding venue</p>
+      <p>Mumbai, Maharashtra</p>
+      <a class="btn btn-maroon" href="https://www.google.com/maps/search/?api=1&amp;query=Wedding+venue+Mumbai" target="_blank" rel="noopener">Open in Maps</a>
+    </section>
+
+    <section id="rsvp" class="section reveal">
+      <p class="kicker">Kindly reply by 10 April 2027</p>
+      <h2 class="section-title">Will you join us?</h2>
+      <form id="rsvp-form" class="rsvp-form" novalidate>
+        <label>
+          Your name
+          <input type="text" name="name" required autocomplete="name" placeholder="e.g. Sharma family" />
+        </label>
+
+        <fieldset class="pill-group">
+          <legend>Will you attend?</legend>
+          <label class="pill"><input type="radio" name="attending" value="yes" checked /><span>Joyfully accept</span></label>
+          <label class="pill"><input type="radio" name="attending" value="no" /><span>Regretfully decline</span></label>
+        </fieldset>
+
+        <div class="guests-row">
+          <span>Number of guests</span>
+          <div class="stepper">
+            <button type="button" data-step="-1" aria-label="Fewer guests">−</button>
+            <output id="guest-count">2</output>
+            <button type="button" data-step="1" aria-label="More guests">+</button>
+          </div>
+        </div>
+
+        <fieldset class="chip-group">
+          <legend>Tap each function you'll attend</legend>
+          <label class="chip"><input type="checkbox" name="functions" value="Muhurtham" checked /><span>Muhurtham</span></label>
+          <label class="chip"><input type="checkbox" name="functions" value="Reception" checked /><span>Reception</span></label>
+        </fieldset>
+
+        <label>
+          A note for the couple
+          <textarea name="note" rows="3" placeholder="Optional"></textarea>
+        </label>
+
+        <button type="submit" class="btn btn-maroon">Send your response</button>
+        <p id="rsvp-msg" class="rsvp-msg" role="status"></p>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <img class="footer-art" src="shiv-shakti-hands.jpg" alt="Lord Shiva and Goddess Shakti's hands reaching toward each other" />
+      <p class="closing">As Barani and Kishor become one, two families become one. Come, bless the beginning of forever.</p>
+      <p class="hashtag">#BaraniWedsKishor</p>
+      <p class="footer-names">With love, Barani &amp; Kishor</p>
+    </footer>
+    <div class="music-dock">
+      <button id="music-toggle" class="music-toggle" type="button" aria-label="Pause music" title="Pause music">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect class="bar b1" x="5" y="6" width="3" height="12" rx="1.5"/><rect class="bar b2" x="10.5" y="3" width="3" height="18" rx="1.5"/><rect class="bar b3" x="16" y="9" width="3" height="6" rx="1.5"/></svg>
+      </button>
+    </div>
+  </main>
+
+  <div id="lightbox" class="lightbox" hidden>
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close">&times;</button>
+    <img id="lightbox-img" alt="Wedding photo, full screen" />
+  </div>
+
+  <audio id="song" src="Kailashkher.mp3" loop preload="auto"></audio>
+  <script src="script.js?v=8"></script>
+</body>
+</html>
